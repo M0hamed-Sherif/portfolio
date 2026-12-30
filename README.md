@@ -16,17 +16,21 @@ Personal portfolio website built with pure **HTML5** and **CSS3** (zero JavaScri
 
 ```text
 portfolio/
-├── main/
-│   ├── index.html
-│   ├── style.css
-│   └── prof.jpg
+├── index.html
+├── style.css
+├── prof.jpg
+├── .nojekyll
 ├── .gitignore
 └── README.md
 ```
 
 ## Running Locally
 
-Open `main/index.html` directly in your browser.
+Open `index.html` directly in your browser.
+
+## GitHub Pages
+
+The site is deployed from the root of the `main` branch.
 
 ## Contact
 
